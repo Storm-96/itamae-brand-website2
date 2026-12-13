@@ -1,0 +1,11 @@
+Itamae, with love. | Local website
+
+1. Extract the entire ZIP to a folder.
+2. Double-click index.html to open the homepage in Chrome or Edge.
+3. Keep the six HTML files, style.css, motion.js and all media files together in the same folder.
+
+No installation, server or ChatGPT login is needed. Photos, videos, fonts and menu filters are local. Booking and order buttons open the Itamae Facebook page and require internet access. Select Message if Facebook opens the profile.
+
+To edit the site, open this folder in VS Code. Menu items and sample prices are in menu.html. The homepage features three of those items in index.html. Fonts are embedded in style.css for offline use. The website folder includes the original font files and licenses. The matcha image is illustrative.
+
+Changes to this folder stay on your computer. They do not update the hosted website.
